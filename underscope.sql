@@ -1,0 +1,4 @@
+-- UNDERSCOPE OPERATOR
+
+SELECT *FROM employees
+WHERE firstName LIKE "_a__Y";
